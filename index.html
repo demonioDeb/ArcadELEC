@@ -5,51 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ArcadELEC</title>
 <meta name="description" content="Un arcade para cajas Amlogic con CoreELEC: camina entre maquinitas, elige un juego y a jugar.">
-<style>
-  @font-face { font-family: "Retro"; src: url("fuentes/PressStart2P.ttf"); }
-  :root { --fondo: #0b0b12; --panel: #16161f; --rosa: #ec3194; --cian: #2ee6ff; --amarillo: #ffd23a;
-          --naranja: #e6961a; --texto: #e8e8ee; --gris: #9a9aaa; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 system-ui, sans-serif; }
-  a { color: var(--cian); }
-  .retro { font-family: "Retro", monospace; letter-spacing: 1px; }
-  header { text-align: center; padding: 56px 20px 40px;
-           background: repeating-linear-gradient(0deg, #0b0b12 0 3px, #101019 3px 4px); border-bottom: 4px solid var(--rosa); }
-  header h1 { margin: 0; font-size: clamp(26px, 6vw, 52px); color: var(--rosa); text-shadow: 4px 4px 0 #5a0d36; }
-  header h1 span { color: #fff; text-shadow: 4px 4px 0 #444; }
-  header p { max-width: 640px; margin: 22px auto 0; color: var(--gris); font-size: 19px; }
-  nav { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
-  nav a { font-family: "Retro", monospace; font-size: 11px; text-decoration: none; color: #111; background: var(--amarillo);
-          padding: 12px 14px; border: 3px solid #fff; box-shadow: 4px 4px 0 #6b5400; }
-  nav a.apoyo { background: var(--rosa); color: #fff; box-shadow: 4px 4px 0 #5a0d36; }
-  main { max-width: 1040px; margin: 0 auto; padding: 0 20px 60px; }
-  section { margin-top: 64px; }
-  h2 { font-family: "Retro", monospace; font-size: 18px; color: var(--amarillo); border-left: 8px solid var(--rosa);
-       padding-left: 14px; line-height: 1.5; }
-  .galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }
-  figure { margin: 0; background: var(--panel); border: 3px solid #2a2a38; padding: 8px; }
-  figure img { width: 100%; display: block; image-rendering: pixelated; }
-  figcaption { color: var(--gris); font-size: 14px; padding: 8px 4px 2px; }
-  .tarjetas { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
-  .tarjeta { background: var(--panel); border: 3px solid #2a2a38; padding: 18px 20px; }
-  .tarjeta h3 { margin: 0 0 6px; color: var(--cian); font-size: 18px; }
-  .tarjeta p { margin: 0; color: #c8c8d4; }
-  .aviso { background: #1d1420; border: 3px solid var(--rosa); padding: 16px 20px; }
-  table { width: 100%; border-collapse: collapse; background: var(--panel); }
-  th, td { text-align: left; padding: 12px 14px; border-bottom: 2px solid #2a2a38; }
-  th { font-family: "Retro", monospace; font-size: 11px; color: var(--naranja); }
-  td.estado { white-space: nowrap; }
-  .listo { color: #4ade80; } .falta { color: var(--amarillo); }
-  .donar { text-align: center; background: var(--panel); border: 3px dashed var(--rosa); padding: 28px; }
-  .donar .qr { width: 180px; height: 180px; margin: 16px auto; display: grid; place-items: center;
-               border: 3px solid #2a2a38; color: var(--gris); font-size: 13px; }
-  ul.creditos { list-style: none; padding: 0; display: grid; gap: 12px; }
-  ul.creditos li { background: var(--panel); border-left: 6px solid var(--cian); padding: 12px 16px; }
-  ul.creditos b { color: #fff; }
-  .boton { display: inline-block; font-size: 11px; padding: 12px 14px; border: 3px solid #fff; text-decoration: none; }
-  .boton.apagado { background: #2a2a38; color: var(--gris); border-color: #44445a; }
-  footer { text-align: center; color: var(--gris); font-size: 14px; padding: 30px 20px 50px; border-top: 2px solid #22222e; }
-</style>
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 
@@ -63,6 +19,7 @@
     <a href="#juegos">Tus juegos</a>
     <a class="apoyo" href="#apoya">Apoya el proyecto</a>
     <a href="#comunidad">Comunidad</a>
+    <a href="cambios.html">Avance</a>
     <a href="#creditos">Créditos</a>
   </nav>
 </header>
