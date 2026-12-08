@@ -1,10 +1,10 @@
 # ArcadELEC
 
 An arcade for Amlogic boxes with CoreELEC: walk among the cabinets on the girders, stand in front
-of one and play. Website: https://demoniodeb.github.io/ArcadELEC/ ([en español](https://demoniodeb.github.io/ArcadELEC/es/))
+of one and play. Website: https://demoniodeb.github.io/ArcadELEC/ ([en español](https://demoniodeb.github.io/ArcadELEC/es/) · [em português](https://demoniodeb.github.io/ArcadELEC/pt/))
 
 This repository only holds the project's website. The arcade's code is not published for now.
-Changelog: [CHANGELOG.md](CHANGELOG.md) · [en español](CHANGELOG.es.md)
+Changelog: [CHANGELOG.md](CHANGELOG.md) · [en español](CHANGELOG.es.md) · [em português](CHANGELOG.pt.md)
 
 ## Credits
 
