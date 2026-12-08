@@ -49,3 +49,6 @@ footer { text-align: center; color: var(--gris); font-size: 14px; padding: 30px 
 .pendiente li::marker { color: var(--amarillo); }
 .idiomas { position: absolute; top: 12px; right: 18px; font-size: 14px; color: var(--gris); }
 .idiomas b { color: #fff; }
+nav a.descarga { background: var(--cian); box-shadow: 4px 4px 0 #0a5560; }
+.boton.grande { font-size: 13px; padding: 16px 20px; margin: 8px 6px; background: var(--cian); color: #111; box-shadow: 4px 4px 0 #0a5560; }
+.boton.grande.claro { background: var(--amarillo); box-shadow: 4px 4px 0 #6b5400; }
