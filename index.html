@@ -1,119 +1,108 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ArcadELEC</title>
-<meta name="description" content="Un arcade para cajas Amlogic con CoreELEC: camina entre maquinitas, elige un juego y a jugar.">
+<meta name="description" content="An arcade for Amlogic boxes with CoreELEC: walk among cabinets, pick a game and play.">
+<link rel="alternate" hreflang="en" href="https://demoniodeb.github.io/ArcadELEC/">
+<link rel="alternate" hreflang="es" href="https://demoniodeb.github.io/ArcadELEC/es/">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+<div class="idiomas"><b>English</b> · <a href="es/">Español</a></div>
 
 <header>
   <h1 class="retro"><span>ARCAD</span>ELEC</h1>
-  <p>Un arcade para tu caja de TV: caminas entre maquinitas sobre las vigas, te paras frente a una
-     y a jugar. Hecho para cajas Amlogic con CoreELEC.</p>
+  <p>An arcade for your TV box: walk among the cabinets on the girders, stand in front of one and play. Made for Amlogic boxes with CoreELEC.</p>
   <nav>
-    <a href="#como-es">Cómo es</a>
-    <a href="#que-tiene">Qué tiene</a>
-    <a href="#juegos">Tus juegos</a>
-    <a class="apoyo" href="#apoya">Apoya el proyecto</a>
-    <a href="#comunidad">Comunidad</a>
-    <a href="cambios.html">Avance</a>
-    <a href="#creditos">Créditos</a>
+    <a href="#look">What it looks like</a>
+    <a href="#features">Features</a>
+    <a href="#games">Your games</a>
+    <a class="apoyo" href="#support">Support the project</a>
+    <a href="#community">Community</a>
+    <a href="changes.html">Progress</a>
+    <a href="#credits">Credits</a>
   </nav>
 </header>
 
 <main>
 
-<section id="como-es">
-  <h2>CÓMO ES</h2>
+<section id="look">
+  <h2>WHAT IT LOOKS LIKE</h2>
   <div class="galeria">
-    <figure><img src="img/sala.png" alt="La sala principal con una maquinita por sistema"><figcaption>La sala: una maquinita por cada sistema (Capcom, Neo Geo, Sega...).</figcaption></figure>
-    <figure><img src="img/sistema.png" alt="Dentro de un sistema"><figcaption>Dentro de un sistema: una maquinita por juego, hasta 18 por pantalla.</figcaption></figure>
-    <figure><img src="img/cartel_sistema.png" alt="Cartel de un sistema"><figcaption>Mira hacia arriba y sale el cartel con la historia del sistema.</figcaption></figure>
-    <figure><img src="img/cartel_juego.png" alt="Cartel de un juego"><figcaption>El cartel de cada juego: su imagen, su historia y sus versiones.</figcaption></figure>
-    <figure><img src="img/lista.png" alt="Lista de juegos"><figcaption>¿Prefieres una lista? Todos tus juegos, con favoritos.</figcaption></figure>
-    <figure><img src="img/historia.png" alt="Historia de un juego"><figcaption>La historia completa de cada juego.</figcaption></figure>
-    <figure><img src="img/menu.png" alt="Menú"><figcaption>Un menú sencillo para ajustarlo a tu gusto.</figcaption></figure>
-    <figure><img src="img/robot.png" alt="El personaje Robot"><figcaption>Elige tu personaje y su color.</figcaption></figure>
+    <figure><img src="img/sala.png" alt="The main hall"><figcaption>The hall: one cabinet for each system (Capcom, Neo Geo, Sega...).</figcaption></figure>
+    <figure><img src="img/sistema.png" alt="Inside a system"><figcaption>Inside a system: one cabinet per game, up to 18 per screen.</figcaption></figure>
+    <figure><img src="img/cartel_sistema.png" alt="A system's sign"><figcaption>Look up and the sign with the system's history appears.</figcaption></figure>
+    <figure><img src="img/cartel_juego.png" alt="A game's sign"><figcaption>Every game's sign: its picture, its history and its versions.</figcaption></figure>
+    <figure><img src="img/lista.png" alt="Game list"><figcaption>Rather have a list? All your games, with favorites.</figcaption></figure>
+    <figure><img src="img/historia.png" alt="A game's history"><figcaption>The full history of every game.</figcaption></figure>
+    <figure><img src="img/menu.png" alt="Menu"><figcaption>A simple menu to make it your own.</figcaption></figure>
+    <figure><img src="img/robot.png" alt="The Robot character"><figcaption>Pick your character and its color.</figcaption></figure>
   </div>
 </section>
 
-<section id="que-tiene">
-  <h2>QUÉ TIENE</h2>
+<section id="features">
+  <h2>FEATURES</h2>
   <div class="tarjetas">
-    <div class="tarjeta"><h3>Arranca solo</h3><p>Prendes la caja y aparece el arcade. Para volver a Kodi, una opción del menú.</p></div>
-    <div class="tarjeta"><h3>Tu control, a tu manera</h3><p>Un asistente te pide cada botón y lo deja listo para el arcade y para los juegos.</p></div>
-    <div class="tarjeta"><h3>Lista de juegos</h3><p>Por sistema, todos juntos o solo tus favoritos, con la historia de cada uno.</p></div>
-    <div class="tarjeta"><h3>Versiones</h3><p>Los juegos con varias versiones (Europa, Japón, EUA...) se eligen desde su cartel.</p></div>
-    <div class="tarjeta"><h3>Personaliza</h3><p>Personaje, colores, forma de las maquinitas, estilo de los carteles y más.</p></div>
-    <div class="tarjeta"><h3>Apaga desde el control</h3><p>Apagar o reiniciar la caja sin levantarte del sillón.</p></div>
+    <div class="tarjeta"><h3>Starts on its own</h3><p>Turn on the box and the arcade appears. To go back to Kodi, there's a menu option.</p></div>
+    <div class="tarjeta"><h3>Your controller, your way</h3><p>A wizard asks for each button and sets it up for the arcade and the games.</p></div>
+    <div class="tarjeta"><h3>Game list</h3><p>By system, all together or just your favorites, with each game's history.</p></div>
+    <div class="tarjeta"><h3>Versions</h3><p>Games with several versions (Europe, Japan, USA...) are picked from their sign.</p></div>
+    <div class="tarjeta"><h3>Make it yours</h3><p>Character, colors, cabinet shapes, sign style and more.</p></div>
+    <div class="tarjeta"><h3>Power off from the controller</h3><p>Power off or restart the box without leaving the couch.</p></div>
   </div>
 </section>
 
-<section id="juegos">
-  <h2>TUS JUEGOS</h2>
-  <div class="aviso">
-    <p><b>El arcade no trae juegos.</b> Cada quien pone los suyos: copias tus archivos .zip a la carpeta de
-       cada sistema y aparecen solos como maquinitas. Usa solo juegos que tengas derecho a usar.</p>
-  </div>
+<section id="games">
+  <h2>YOUR GAMES</h2>
+  <div class="aviso"><p><b>The arcade comes with no games.</b> Everyone adds their own: copy your .zip files into each system's folder and they show up as cabinets. Only use games you have the right to use.</p></div>
 </section>
 
-<section id="apoya">
-  <h2>APOYA EL PROYECTO</h2>
-  <p>El arcade es gratis. Las donaciones pagan lo que hace falta para seguir mejorándolo: no se cobra por
-     el emulador ni por ningún juego.</p>
+<section id="support">
+  <h2>SUPPORT THE PROJECT</h2>
+  <p>The arcade is free. Donations pay for what's needed to keep improving it: nobody is charged for the emulator or for any game.</p>
   <table>
-    <tr><th>LO QUE HACE FALTA</th><th>PARA QUÉ</th><th>ESTADO</th></tr>
-    <tr><td>Membresía de la herramienta de desarrollo</td><td>Programar y probar cada mejora</td><td class="estado falta">Mensual</td></tr>
-    <tr><td>Cajas Amlogic de distintos modelos</td><td>Que funcione en más cajas</td><td class="estado falta">Falta</td></tr>
-    <tr><td>Discos duros</td><td>Respaldos y pruebas</td><td class="estado falta">Falta</td></tr>
-    <tr><td>Memorias SD y USB</td><td>Probar las imágenes para quemar</td><td class="estado listo">Comprado</td></tr>
-    <tr><td>Teclado</td><td>Para trabajar en las cajas</td><td class="estado falta">Falta</td></tr>
+    <tr><th>WHAT'S NEEDED</th><th>WHAT FOR</th><th>STATUS</th></tr>
+    <tr><td>Development tool membership</td><td>Programming and testing every improvement</td><td class="estado falta">Monthly</td></tr>
+    <tr><td>Amlogic boxes of different models</td><td>Making it work on more boxes</td><td class="estado falta">Needed</td></tr>
+    <tr><td>Hard drives</td><td>Backups and testing</td><td class="estado falta">Needed</td></tr>
+    <tr><td>SD cards and USB sticks</td><td>Testing the images to flash</td><td class="estado listo">Bought</td></tr>
+    <tr><td>Keyboard</td><td>Working on the boxes</td><td class="estado falta">Needed</td></tr>
   </table>
   <div class="donar" style="margin-top:22px">
-    <p class="retro" style="font-size:13px;color:var(--rosa)">MUY PRONTO</p>
-    <div class="qr">aquí va el QR</div>
-    <p>Podrás apoyar con una donación única o cada mes en <b>Patreon</b>.</p>
-    <p><span class="boton apagado retro">PATREON · PRÓXIMAMENTE</span></p>
+    <p class="retro" style="font-size:13px;color:var(--rosa)">COMING SOON</p>
+    <div class="qr">the QR code goes here</div>
+    <p>You'll be able to support it with a one-time or monthly donation on <b>Patreon</b>.</p>
+    <p><span class="boton apagado retro">PATREON · COMING SOON</span></p>
   </div>
 </section>
 
-<section id="comunidad">
-  <h2>COMUNIDAD</h2>
+<section id="community">
+  <h2>COMMUNITY</h2>
   <div class="tarjetas">
-    <div class="tarjeta"><h3>Discord</h3><p>Para platicar, pedir ayuda, compartir tu tablero arcade y proponer
-      mejoras.</p><p style="margin-top:14px"><span class="boton apagado retro">DISCORD · PRÓXIMAMENTE</span></p></div>
-    <div class="tarjeta"><h3>Patreon</h3><p>Noticias del avance, la lista de compras al día y quién apoya
-      el proyecto.</p><p style="margin-top:14px"><span class="boton apagado retro">PATREON · PRÓXIMAMENTE</span></p></div>
+    <div class="tarjeta"><h3>Discord</h3><p>To chat, ask for help, show off your arcade panel and suggest improvements.</p><p style="margin-top:14px"><span class="boton apagado retro">DISCORD · COMING SOON</span></p></div>
+    <div class="tarjeta"><h3>Patreon</h3><p>Progress news, the shopping list kept up to date and who supports the project.</p><p style="margin-top:14px"><span class="boton apagado retro">PATREON · COMING SOON</span></p></div>
   </div>
 </section>
 
-<section id="creditos">
-  <h2>CRÉDITOS</h2>
-  <p>Este proyecto existe gracias al trabajo de otras personas. Todo el mérito para ellos:</p>
+<section id="credits">
+  <h2>CREDITS</h2>
+  <p>This project exists thanks to other people's work. All the credit goes to them:</p>
   <ul class="creditos">
-    <li><b>DKAFE</b>, de Jon Wilson (10yard): el frontend en el que está basado este arcade.
-        <a href="https://github.com/10yard/dkafe">github.com/10yard/dkafe</a></li>
-    <li><b>FinalBurn Neo</b>, del equipo de FBNeo: el emulador de los juegos (uso personal, no comercial).
-        <a href="https://github.com/finalburnneo/FBNeo">github.com/finalburnneo/FBNeo</a></li>
-    <li><b>CoreELEC</b>, del equipo de CoreELEC: el sistema de la caja.
-        <a href="https://coreelec.org">coreelec.org</a></li>
-    <li><b>Arcade-History</b>: la historia de cada juego (history.xml).
-        <a href="https://www.arcade-history.com">arcade-history.com</a></li>
-    <li><b>pygame</b> y <b>SDL</b>: los gráficos, el sonido y los controles.
-        <a href="https://www.pygame.org">pygame.org</a> · <a href="https://www.libsdl.org">libsdl.org</a></li>
-    <li><b>Press Start 2P</b>, de CodeMan38, y <b>tom-thumb</b>, de Robey Pointer: las letras.</li>
+    <li><b>DKAFE</b>, by Jon Wilson (10yard): the frontend this arcade is based on. <a href="https://github.com/10yard/dkafe">github.com/10yard/dkafe</a></li>
+    <li><b>FinalBurn Neo</b>, by the FBNeo team: the games' emulator (personal, non-commercial use). <a href="https://github.com/finalburnneo/FBNeo">github.com/finalburnneo/FBNeo</a></li>
+    <li><b>CoreELEC</b>, by the CoreELEC team: the box's system. <a href="https://coreelec.org">coreelec.org</a></li>
+    <li><b>Arcade-History</b>: every game's history (history.xml). <a href="https://www.arcade-history.com">arcade-history.com</a></li>
+    <li><b>pygame</b> and <b>SDL</b>: graphics, sound and controllers. <a href="https://www.pygame.org">pygame.org</a> · <a href="https://www.libsdl.org">libsdl.org</a></li>
+    <li><b>Press Start 2P</b>, by CodeMan38, and <b>tom-thumb</b>, by Robey Pointer: the fonts.</li>
   </ul>
 </section>
 
 </main>
 
 <footer>
-  ArcadELEC es un proyecto personal y no está afiliado a ninguno de los proyectos mencionados.
-  Todas las marcas pertenecen a sus dueños.
+  ArcadELEC is a personal project and is not affiliated with any of the projects mentioned. All trademarks belong to their owners.
 </footer>
-
 </body>
 </html>
